@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Order.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+  <nav class="navbar" data-bs-theme="light">
+    <!-- Navbar content -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <h1 style="color: crimson;">FoodieExpress</h1>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a style="margin-left: 50px;" class="nav-link active" aria-current="page" href="Home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a style="margin-left: 50px;" class="nav-link" href="About.html">About Us</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a style="margin-left: 50px;" class="nav-link dropdown-toggle" href="#" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Services
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="order.html">Online order</a></li>
+                <li><a class="dropdown-item" href="#">Home delivery</a></li>
+
+
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a style="margin-left: 50px;" class="nav-link" href="Contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true"></a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input style="margin-left: 100px;width: 300px;" class="form-control me-2" type="search" placeholder="Search"
+              aria-label="Search" />
+            <button style="margin-left: 50px;" class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </nav>
+  <div class="div3">
+    <div class="div4">
+      <h1 class="he3">Select Your Burger</h1>
+      <div class="div5">
+        <img class="img1"
+          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="">
+        <h1 class="h4"><b>Classic Cheeseburger</b></h1>
+        <p class="p1"> Cheddar cheese, lettuce, pickles, red onion, & secret sauce.</p>
+        <p class="p2"><b>₹199</b></p>
+        <a class="an2" href="">Select</a>
+      </div>
+      <div class="div5">
+        <img class="img1"
+          src="https://media.istockphoto.com/id/2061716709/photo/grilled-rib-burger.webp?b=1&s=612x612&w=0&k=20&c=Wr5FVrvoxpf4areNnoIXzsGOy4xQb1qa3c6vw5PyZdk="
+          alt="">
+        <h1 class="h4"><b>Crispy Burger</b></h1>
+        <p class="p1"> Mayo, fresh lettuce, & tangy pickles on a sesame bun.</p>
+        <p class="p2"><b>₹179</b></p>
+        <a class="an2" href="">Select</a>
+      </div>
+      <div class="div5">
+        <img class="img1" src="2sif-beef-burger-7262651_1920.jpg" alt="">
+        <h1 class="h4"><b>Double Bacon Smash</b></h1>
+        <p class="p1">Two grilled patties, crispy bacon, melted double cheese, & BBQ glaze.</p>
+        <p class="p2"><b>₹299</b></p>
+        <a class="an2" href="">Select</a>
+      </div>
+      <div class="div5">
+        <img class="img1" src="charlvera-burger-7419428_1920.jpg" alt="">
+        <h1 class="h4"><b>Veggie Supreme</b></h1>
+        <p class="p1">Crispy potato & herb patty, tomato, onions, spicy mayo, & cheese.</p>
+        <p class="p2"><b>₹149</b></p>
+        <a class="an2" href="">Select</a>
+      </div>
+
+    </div>
+    <div class="div6">
+      <h1 class="he3">Place Your Order</h1>
+      <div class="input-group mb-3">
+        <span class="input-group-text" id="basic-addon1">@</span>
+        <input type="text" class="form-control" placeholder="Username" aria-label="Username"
+          aria-describedby="basic-addon1">
+      </div>
+
+      <div class="input-group mb-3">
+        <input type="text" class="form-control" placeholder="Recipient’s username" aria-label="Recipient’s username"
+          aria-describedby="basic-addon2">
+        <span class="input-group-text" id="basic-addon2">@example.com</span>
+      </div>
+
+      <div class="mb-3">
+        <label for="basic-url" class="form-label">Selected Burger</label>
+        <div class="input-group">
+          <span class="input-group-text" id="basic-addon3">Your Order</span>
+          <input type="text" class="form-control" id="basic-url" aria-describedby="basic-addon3 basic-addon4">
+        </div>
+        <div class="form-text" id="basic-addon4">Payment</div>
+      </div>
+
+      <div class="input-group mb-3">
+        <span class="input-group-text">$</span>
+        <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+        <span class="input-group-text">.00</span>
+      </div>
+
+      <div class="input-group mb-3">
+        <input type="text" class="form-control" placeholder="Phone Number" aria-label="Username">
+        <span class="input-group-text">@</span>
+        <input type="text" class="form-control" placeholder="Quantity" aria-label="Server">
+      </div>
+
+      <div class="input-group">
+        <span class="input-group-text">Adress</span>
+        <textarea class="form-control" aria-label="With textarea"></textarea>
+
+      </div>
+      <button type="button" class="btn btn-primary"
+        style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;margin-top: 60px;height: 60px;width: 200px;font-size: 20px;margin-left: 180px;border-radius: 30px;">
+        Payment
+      </button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+</body>
+
+</html>

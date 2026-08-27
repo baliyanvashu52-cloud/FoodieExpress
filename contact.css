@@ -1,0 +1,139 @@
+.heading1 {
+    font-size: 30x;
+    margin: 0px;
+    color: rgb(49, 48, 47);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.p1 {
+    margin: 0px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.div1 {
+    height: 700px;
+    background-color: aliceblue;
+    margin-top: 20px;
+    padding: 0px;
+
+}
+
+.div2 {
+    height: 650px;
+    width: 550px;
+    margin-left: 150px;
+    margin-top: 20px;
+    padding: 0px;
+    float: left;
+}
+
+.div3 {
+    height: 600px;
+    width: 500px;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    float: left;
+    box-shadow: 0 4px 12px rgb(82, 54, 60);
+}
+
+.div4 {
+    height: 130px;
+    width: 450px;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-left: 5px solid rgb(52, 175, 18);
+    padding: 2px;
+    box-shadow: 0 4px 12px rgb(90, 28, 41);
+}
+
+.heading2 {
+    font-size: 20px;
+    margin: 0px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.p2 {
+    font-size: 15px;
+    margin: 0px;
+    margin-left: 20px;
+    color: rgb(93, 95, 97);
+    margin-top: 10px;
+}
+
+.headiong3 {
+    margin: 0px;
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.div5 {
+    height: 400px;
+    background-color: rgb(138, 41, 157);
+}
+
+.div6 {
+    float: left;
+    height: 200px;
+    width: 400px;
+}
+
+.heading4 {
+    margin: 0px;
+    margin-top: 50px;
+    margin-left: 50px;
+    color: rgb(20, 144, 35);
+    float: left;
+}
+
+.heading5 {
+    margin: 0px;
+    margin-top: 50px;
+    color: rgb(215, 73, 34);
+    float: left;
+}
+
+.div7 {
+    height: 400px;
+    width: 200px;
+    float: left;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.heading6 {
+    font-size: 25px;
+    color: white;
+}
+
+.a1 {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.div8 {
+    height: 400px;
+    width: 300px;
+    float: left;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.div9 {
+    height: 400px;
+    width: 300px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.image1 {
+    height: 40px;
+    margin-left: 10px;
+}
